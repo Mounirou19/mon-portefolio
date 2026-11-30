@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulaire vers Google Sheets ou CRM : automatiser</title>
+<meta name="description" content="Comment envoyer automatiquement les demandes de votre formulaire de contact vers Google Sheets ou un CRM : principe, étapes, pièges et règles RGPD.">
+<link rel="canonical" href="https://mouniroucisse.fr/blog/formulaire-vers-google-sheets-crm/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://mouniroucisse.fr/blog/formulaire-vers-google-sheets-crm/">
+<meta property="og:title" content="Formulaire vers Google Sheets ou CRM : automatiser">
+<meta property="og:description" content="Comment envoyer automatiquement les demandes de votre formulaire de contact vers Google Sheets ou un CRM : principe, étapes, pièges et règles RGPD.">
+<meta property="og:image" content="https://mouniroucisse.fr/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Envoyer automatiquement les demandes d'un formulaire vers un tableur ou un CRM",
+    "description": "Comment envoyer automatiquement les demandes de votre formulaire de contact vers Google Sheets ou un CRM : principe, étapes, pièges et règles RGPD.",
+    "url": "https://mouniroucisse.fr/blog/formulaire-vers-google-sheets-crm/",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "inLanguage": "fr-FR",
+    "mainEntityOfPage": "https://mouniroucisse.fr/blog/formulaire-vers-google-sheets-crm/",
+    "author": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "image": "https://mouniroucisse.fr/img/og.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://mouniroucisse.fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Conseils",
+        "item": "https://mouniroucisse.fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Formulaire vers tableur ou CRM",
+        "item": "https://mouniroucisse.fr/blog/formulaire-vers-google-sheets-crm/"
+      }
+    ]
+  }
+]
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="/" class="mark">Mounirou Cissé<span>.</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#offres">Prestations</a>
+      <a href="/#projets">Réalisations</a>
+      <a href="/#methode">Méthode</a>
+      <a href="/#apropos">À propos</a>
+      <a href="/blog/">Conseils</a>
+      <a href="/plans/">Plans</a>
+      <a href="/#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="sec article">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/blog/">Conseils</a> › Formulaire vers tableur ou CRM</nav>
+      <header class="art-head">
+        <h1>Envoyer automatiquement les demandes d'un formulaire vers un tableur ou un CRM</h1>
+        <p class="lede">Recopier à la main chaque demande reçue par le formulaire du site fait perdre du temps, et finit par faire perdre des clients. Voici comment la transmettre automatiquement vers un tableur ou un CRM, et ce qu'il faut vérifier avant.</p>
+        <div class="byline">
+          <img src="/img/photo.jpg" alt="" width="40" height="40">
+          <span>Par <strong>Mounirou Cissé</strong>, développeur web freelance · <time datetime="2026-11-30">30 novembre 2026</time> · 5 min de lecture</span>
+        </div>
+      </header>
+
+      <div class="art-body">
+        <h2 id="le-probleme-la-demande-qui-reste-dans-la-boite-mail">Le problème : la demande qui reste dans la boîte mail</h2>
+
+        <p>Un formulaire de contact envoie en général un e-mail, et c'est tout. Pour suivre vos demandes, vous les recopiez dans un tableur ou un CRM, ou vous cherchez dans votre boîte mail quand un client relance. Les risques sont connus : une demande oubliée, une faute de frappe dans un numéro, un suivi qui dépend de votre mémoire.</p>
+
+        <p>L'automatisation consiste à faire arriver chaque demande, dès qu'elle est envoyée, <strong>dans l'outil où vous la suivez</strong> : une ligne dans Google Sheets, une fiche contact dans un CRM, et une alerte pour vous prévenir. C'est l'un des cas les plus simples à automatiser, et l'un des plus utiles.</p>
+
+        <h2 id="le-principe-un-webhook-qui-recoit-la-demande">Le principe : un webhook qui reçoit la demande</h2>
+
+        <p>La plupart des outils d'automatisation fonctionnent de la même façon. Le formulaire du site envoie les données à une adresse web dédiée, le « webhook ». L'outil la reçoit et lance une suite d'actions.</p>
+
+        <p>Sous n8n, le nœud Webhook sert de point de départ : il reçoit les données d'une application ou d'un service dès qu'un événement se produit. Il propose deux adresses : une adresse de test, utilisée pendant la construction du scénario, et une adresse de production, enregistrée quand vous publiez le scénario. Pour une demande réelle, c'est l'adresse de production qui compte, et ses exécutions se consultent ensuite dans l'onglet « Executions ».</p>
+
+        <h2 id="les-etapes-en-pratique">Les étapes, en pratique</h2>
+
+        <ol>
+          <li><strong>Définir les colonnes.</strong> Date, nom, e-mail, téléphone, message, page d'origine. Quelques champs bien choisis valent mieux qu'un tableau de vingt colonnes.</li>
+          <li><strong>Recevoir la demande.</strong> Le formulaire envoie ses champs au webhook.</li>
+          <li><strong>Nettoyer si besoin.</strong> Un nœud « Edit Fields » permet de renommer ou de réordonner les champs pour qu'ils correspondent aux colonnes du tableur.</li>
+          <li><strong>Écrire dans le tableur.</strong> Le nœud Google Sheets propose l'opération « Append Row », qui ajoute une ligne à la fin des données. Si vous voulez éviter les doublons (la même personne qui écrit deux fois), l'opération « Append or Update Row » met à jour la ligne existante quand elle trouve une correspondance, par exemple sur l'e-mail.</li>
+          <li><strong>Vous prévenir.</strong> Une notification par e-mail ou par message avec le résumé de la demande, pour répondre vite.</li>
+        </ol>
+
+        <p>Un point de détail utile : en mode « Map Automatically », les champs reçus doivent porter <strong>exactement le nom des colonnes</strong> de la feuille. Sinon, par défaut, n8n crée de nouvelles colonnes pour les champs en trop. Vous pouvez choisir de les ignorer ou de bloquer l'exécution avec une erreur.</p>
+
+        <h2 id="tableur-ou-crm-lequel-choisir">Tableur ou CRM : lequel choisir ?</h2>
+
+        <table>
+        <thead><tr><th>Critère</th><th>Tableur (Google Sheets)</th><th>CRM</th></tr></thead>
+        <tbody>
+        <tr><td>Mise en place</td><td>Très rapide</td><td>Plus longue</td></tr>
+        <tr><td>Volume adapté</td><td>Quelques demandes par semaine</td><td>Suivi de nombreux contacts et d'étapes de vente</td></tr>
+        <tr><td>Suivi des relances</td><td>À la main</td><td>Intégré (statuts, tâches, historique)</td></tr>
+        <tr><td>Coût</td><td>Souvent déjà en place</td><td>Selon l'outil et l'offre</td></tr>
+        </tbody>
+        </table>
+
+        <p>Si vous recevez quelques demandes par semaine, le tableur suffit largement : mieux vaut un outil que vous ouvrez vraiment qu'un CRM que vous n'alimentez plus. Quand vous voulez suivre les relances, les devis et l'historique des échanges, le CRM devient pertinent. Côté technique, les deux sont accessibles : n8n propose par exemple un nœud HubSpot qui sait créer ou mettre à jour un contact.</p>
+
+        <h2 id="les-pieges-a-eviter">Les pièges à éviter</h2>
+
+        <ul>
+          <li><strong>Doublons.</strong> Sans règle de correspondance, la même personne apparaît plusieurs fois. Choisissez la clé (l'e-mail le plus souvent) dès le départ.</li>
+          <li><strong>Formulaire modifié, colonnes cassées.</strong> Si vous ajoutez un champ au formulaire sans adapter la feuille, la ligne peut se décaler ou une erreur apparaître. Prévoyez une alerte quand le scénario échoue, sinon une demande peut se perdre sans que vous le sachiez.</li>
+          <li><strong>Webhook ouvert à tous.</strong> Une adresse de webhook trouvée par un robot peut recevoir du spam. n8n permet d'exiger une authentification (Basic, en-tête, JWT), de limiter l'accès à une liste d'adresses IP et d'ignorer les robots.</li>
+          <li><strong>Feuille mal organisée.</strong> Si les données de la feuille comportent des lignes vides ou des ruptures, l'option « Use Append » peut placer les nouvelles lignes au mauvais endroit, d'après la documentation de n8n.</li>
+        </ul>
+
+        <h2 id="ce-que-dit-le-rgpd">Ce que dit le RGPD</h2>
+
+        <p>Un formulaire collecte des données personnelles, et les envoyer vers un tableur ou un CRM ne change pas vos obligations. Selon la CNIL, vous devez informer la personne au moment de la collecte : votre identité, la finalité (répondre à sa demande, par exemple), la base légale, le caractère obligatoire ou facultatif des champs, les destinataires, la durée de conservation, les droits de la personne et la possibilité de saisir la CNIL.</p>
+
+        <p>Deux conséquences pour votre automatisation. D'abord, le principe de minimisation : ne collectez que ce dont vous avez besoin pour répondre. Ensuite, le tableur, le CRM et l'outil d'automatisation sont des <strong>destinataires</strong> ou des sous-traitants : ils doivent figurer dans votre information. La CNIL recommande une information courte et lisible sous le formulaire, avec un lien vers une politique de confidentialité complète. Pour les mentions de votre site, voir <a href="/blog/mentions-legales-site-vitrine/">Mentions légales d'un site : ce qui est obligatoire</a>. Ce texte n'est pas un avis juridique : en cas de doute, rapprochez-vous de la CNIL ou d'un juriste.</p>
+
+        <h2 id="quel-outil-pour-le-construire">Quel outil pour le construire ?</h2>
+
+        <p>Le choix de l'outil dépend de votre volume et de l'hébergement souhaité, comme on l'a vu dans <a href="/blog/n8n-zapier-make-comparatif/">n8n, Zapier ou Make : quel outil choisir ?</a>. Ce scénario est court, donc peu coûteux à faire tourner, sur n'importe lequel des trois. Pour d'autres idées dans la même veine, <a href="/blog/automatiser-taches-repetitives-pme/">7 tâches répétitives qu'une PME peut automatiser</a>.</p>
+
+        <h2 id="quand-faire-appel-a-un-freelance">Quand faire appel à un freelance</h2>
+
+        <p>Le scénario de base se monte en quelques heures. Le temps passe surtout dans les détails : gestion des doublons, alertes d'erreur, sécurisation du webhook, branchement sur votre CRM. Je mets en place des automatisations sous n8n pour <a href="/automatisation-n8n/">300 à 1 500 € selon la complexité</a>, avec un prix fixé avant de commencer.</p>
+
+        <h2 id="sources">Sources</h2>
+
+        <ul>
+          <li><a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/" rel="noopener">n8n Docs : nœud Webhook</a> (consulté le 30 novembre 2026)</li>
+          <li><a href="https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/sheet-operations/" rel="noopener">n8n Docs : nœud Google Sheets, opérations sur les feuilles</a> (consulté le 30 novembre 2026)</li>
+          <li><a href="https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.hubspot/" rel="noopener">n8n Docs : nœud HubSpot</a> (consulté le 30 novembre 2026)</li>
+          <li><a href="https://www.cnil.fr/fr/conformite-rgpd-information-des-personnes-et-transparence" rel="noopener">CNIL : Conformité RGPD, comment informer les personnes et assurer la transparence ?</a> (consulté le 30 novembre 2026)</li>
+          <li><a href="https://www.cnil.fr/fr/passer-laction/rgpd-exemples-de-mentions-dinformation" rel="noopener">CNIL : RGPD, exemples de mentions d'information</a> (consulté le 30 novembre 2026)</li>
+        </ul>
+
+        <h2>À lire aussi</h2>
+        <ul>
+          <li><a href="/blog/automatiser-taches-repetitives-pme/">7 tâches répétitives qu'une PME peut automatiser dès maintenant</a></li>
+          <li><a href="/blog/n8n-zapier-make-comparatif/">n8n, Zapier ou Make : quel outil d'automatisation choisir ?</a></li>
+        </ul>
+
+        <aside class="art-cta">
+          <h2>Vos demandes arrivent par e-mail et vous les recopiez ?</h2>
+          <p>Je relie le formulaire de votre site à votre tableur ou à votre CRM, avec une alerte à chaque nouvelle demande. Décrivez votre outil actuel, je vous dis ce qui est faisable et à quel prix.</p>
+          <a class="btn" href="#contact">Décrire mon besoin</a>
+        </aside>
+      </div>
+    </div>
+  </article>
+
+  <!-- CONTACT -->
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <h2>Vos demandes arrivent par e-mail et vous les recopiez ?</h2>
+      <p style="margin-top:16px;max-width:52ch">Réponse sous 24 h en semaine. Décrivez votre besoin en quelques lignes, je vous dis ce qui est faisable, en combien de temps et pour quel prix.</p>
+      <form class="cform" id="cform" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="1e90bb98-832b-46aa-9f76-d436bba213b8">
+        <input type="hidden" name="subject" value="Nouveau message depuis mouniroucisse.fr (Article formulaire-vers-google-sheets-crm)">
+        <input type="hidden" name="from_name" value="Portfolio mouniroucisse.fr">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas cocher (anti-spam)">
+        <div class="row">
+          <label>Nom<input type="text" name="name" required autocomplete="name"></label>
+          <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Votre projet en quelques mots<textarea name="message" required placeholder="Ex. : les demandes du formulaire arrivent par e-mail, je les recopie dans un tableur et je perds du temps le lundi."></textarea></label>
+        <button class="btn" type="submit">Envoyer le message</button>
+        <p class="legal">Vos informations servent uniquement à vous répondre et ne sont jamais transmises à des tiers. <a href="/mentions-legales.html">Données personnelles et mentions légales</a></p>
+        <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
+      </form>
+      <p style="margin:30px 0 8px">
+        <a class="mail" id="mail" href="mailto:contact@mouniroucisse.fr">contact@mouniroucisse.fr</a>
+        <span class="copied" id="copied">Copié</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:contact@mouniroucisse.fr?subject=Projet%20web">Écrire un mail</a>
+        <button class="btn ghost" id="copy">Copier l'adresse</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/mounirou-cisse-a86a4a1a1/" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://www.malt.fr/profile/mouniroucisse" rel="noopener">Malt</a>
+        <a class="btn ghost" href="https://github.com/Mounirou19" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.instagram.com/mounirou6c/" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Mounirou Cissé — Développeur web freelance, Île-de-France</span>
+  <span><a href="/creation-site-vitrine/">Site vitrine</a> · <a href="/application-web-sur-mesure/">Application web</a> · <a href="/automatisation-n8n/">Automatisation n8n</a> · <a href="/maintenance-site-web/">Maintenance</a> · <a href="/developpeur-web-freelance/">Développeur freelance</a> · <a href="/diagnostic-facture-electronique/">Diagnostic facture électronique</a> · <a href="/blog/">Conseils</a> · <a href="/mentions-legales.html">Mentions légales</a></span>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
