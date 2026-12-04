@@ -30,7 +30,7 @@ Statut : `todo` → `publié` (avec la date). La tâche de publication prend la 
 | 21 | n8n-zapier-make-comparatif | n8n, Zapier ou Make : quel outil d'automatisation choisir ? | n8n zapier make comparatif | Automatisation n8n | publié 2026-11-27 |
 | 22 | formulaire-vers-google-sheets-crm | Envoyer automatiquement les demandes d'un formulaire vers un tableur ou un CRM | formulaire vers google sheets automatique | Automatisation n8n | publié 2026-11-30 |
 | 23 | ia-pme-cas-usage-concrets | L'IA pour une PME : cinq cas d'usage concrets (et ce qui ne marche pas) | IA pour PME cas d'usage | Automatisation / Application | publié 2026-12-02 |
-| 24 | logiciel-sur-mesure-ou-saas | Logiciel sur mesure ou abonnement : comment décider ? | logiciel sur mesure ou saas | Application web | todo |
+| 24 | logiciel-sur-mesure-ou-saas | Logiciel sur mesure ou abonnement : comment décider ? | logiciel sur mesure ou saas | Application web | publié 2026-12-04 |
 | 25 | prix-application-web-sur-mesure | Combien coûte une application web sur mesure ? | prix application web sur mesure | Application web | todo |
 | 26 | mvp-startup-par-ou-commencer | MVP : quoi inclure dans la première version de son application | créer un mvp application web | Application web (startups) | todo |
 | 27 | espace-client-web-entreprise | Créer un espace client pour son entreprise : fonctions et coûts | créer un espace client en ligne | Application web | todo |
