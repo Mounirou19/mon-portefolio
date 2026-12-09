@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Créer un MVP : quoi inclure dans sa première version</title>
+<meta name="description" content="Créer un MVP d'application web : ce qu'est vraiment un produit minimum viable, comment trier les fonctions avec la méthode MoSCoW et par où commencer.">
+<link rel="canonical" href="https://mouniroucisse.fr/blog/mvp-startup-par-ou-commencer/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://mouniroucisse.fr/blog/mvp-startup-par-ou-commencer/">
+<meta property="og:title" content="Créer un MVP : quoi inclure dans sa première version">
+<meta property="og:description" content="Créer un MVP d'application web : ce qu'est vraiment un produit minimum viable, comment trier les fonctions avec la méthode MoSCoW et par où commencer.">
+<meta property="og:image" content="https://mouniroucisse.fr/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "MVP : quoi inclure dans la première version de son application",
+    "description": "Créer un MVP d'application web : ce qu'est vraiment un produit minimum viable, comment trier les fonctions avec la méthode MoSCoW et par où commencer.",
+    "url": "https://mouniroucisse.fr/blog/mvp-startup-par-ou-commencer/",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "inLanguage": "fr-FR",
+    "mainEntityOfPage": "https://mouniroucisse.fr/blog/mvp-startup-par-ou-commencer/",
+    "author": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "image": "https://mouniroucisse.fr/img/og.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://mouniroucisse.fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Conseils",
+        "item": "https://mouniroucisse.fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Créer un MVP d'application",
+        "item": "https://mouniroucisse.fr/blog/mvp-startup-par-ou-commencer/"
+      }
+    ]
+  }
+]
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="/" class="mark">Mounirou Cissé<span>.</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#offres">Prestations</a>
+      <a href="/#projets">Réalisations</a>
+      <a href="/#methode">Méthode</a>
+      <a href="/#apropos">À propos</a>
+      <a href="/blog/">Conseils</a>
+      <a href="/plans/">Plans</a>
+      <a href="/#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="sec article">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/blog/">Conseils</a> › Créer un MVP d'application</nav>
+      <header class="art-head">
+        <h1>MVP : quoi inclure dans la première version de son application</h1>
+        <p class="lede">Un MVP n'est pas une application au rabais : c'est le moyen le moins coûteux de vérifier qu'on a un vrai besoin en face de soi. Voici comment décider de ce qui entre dans la première version, et de ce qui attend.</p>
+        <div class="byline">
+          <img src="/img/photo.jpg" alt="" width="40" height="40">
+          <span>Par <strong>Mounirou Cissé</strong>, développeur web freelance · <time datetime="2026-12-09">9 décembre 2026</time> · 5 min de lecture</span>
+        </div>
+      </header>
+
+      <div class="art-body">
+        <h2 id="ce-qu-un-mvp-est-vraiment">Ce qu'un MVP est vraiment</h2>
+
+        <p>MVP signifie <em>minimum viable product</em>, « produit minimum viable ». Le terme vient de la méthode Lean Startup d'Eric Ries. Sa définition n'est pas « une version incomplète » : c'est la version d'un nouveau produit qui permet de <strong>collecter un maximum d'apprentissage validé sur les clients, avec le moins d'effort possible</strong>. Ries précise lui-même que le MVP n'est pas une affaire de produit minimal et que la définition n'a rien de mécanique : elle demande du jugement.</p>
+
+        <p>Retenez donc l'objectif : un MVP sert à <strong>apprendre</strong>. Les utilisateurs veulent-ils ce que vous construisez ? Reviennent-ils ? Sont-ils prêts à payer ? Si la première version ne permet pas de répondre à ces questions, elle ne mérite pas le nom de MVP, même petite.</p>
+
+        <p>Ries note aussi que cette démarche a un coût : parler aux clients, suivre des indicateurs. Si votre besoin est évident, par exemple remplacer un tableur interne que toute l'équipe utilise déjà, vous pouvez vous passer du vocabulaire startup et construire directement l'outil.</p>
+
+        <h2 id="avant-de-coder-tester-sans-application">Avant de coder : tester sans application</h2>
+
+        <p>Un MVP n'est pas toujours un logiciel. Shopify en décrit plusieurs formes, des moins coûteuses aux plus abouties :</p>
+
+        <ul>
+          <li><strong>Une page d'atterrissage</strong> qui présente le produit et recueille des inscriptions : on mesure l'intérêt avant d'écrire une ligne de l'application.</li>
+          <li><strong>Une vidéo explicative.</strong> Shopify rappelle que Dropbox a débuté ainsi.</li>
+          <li><strong>Le « magicien d'Oz »</strong> : le service paraît automatisé, mais tout est fait à la main en coulisses.</li>
+          <li><strong>Le MVP concierge</strong> : un service manuel et personnalisé pour les premiers clients, automatisé plus tard.</li>
+          <li><strong>Une application à fonction unique</strong>, qui teste une seule fonction clé. Shopify cite Facebook à ses débuts.</li>
+        </ul>
+
+        <p>Pour un service de mise en relation, par exemple, vous pouvez commencer avec un formulaire, un tableur et des e-mails envoyés à la main. Si dix clients l'utilisent, vous saurez quoi automatiser en premier. Une <a href="/automatisation-n8n/">automatisation</a> légère suffit parfois à tenir plusieurs semaines avant de construire une vraie application.</p>
+
+        <h2 id="trier-les-fonctions-la-methode-moscow">Trier les fonctions : la méthode MoSCoW</h2>
+
+        <p>Quand l'application s'impose, la difficulté devient le tri : chaque idée semble indispensable. La méthode MoSCoW, créée par Dai Clegg lorsqu'il travaillait chez Oracle, range chaque fonction dans l'une de quatre catégories :</p>
+
+        <table>
+        <thead><tr><th>Catégorie</th><th>Sens</th><th>Dans la première version ?</th></tr></thead>
+        <tbody>
+        <tr><td>Must have</td><td>Non négociable : sans elle, le produit ne fonctionne pas</td><td>Oui</td></tr>
+        <tr><td>Should have</td><td>Importante, mais le produit fonctionne sans elle</td><td>Probablement pas</td></tr>
+        <tr><td>Could have</td><td>Agréable, impact faible si elle manque</td><td>Non</td></tr>
+        <tr><td>Won't have</td><td>Écartée pour cette période</td><td>Non, et on l'écrit</td></tr>
+        </tbody>
+        </table>
+
+        <p class="note">Source : ProductPlan, glossaire MoSCoW.</p>
+
+        <p>La dernière colonne compte autant que les autres : ProductPlan indique que la catégorie « won't have » aide à limiter le glissement du périmètre. Écrire noir sur blanc ce qui ne sera <em>pas</em> fait protège le budget et les délais. ProductPlan signale aussi la limite de la méthode : elle classe sans mesurer. Fixez donc des critères communs, par exemple l'effet sur l'usage principal contre l'effort de développement, et décidez à plusieurs.</p>
+
+        <h2 id="un-exemple-de-tri">Un exemple de tri</h2>
+
+        <p>Prenons une plateforme où des particuliers réservent des artisans. Une première version utile pourrait ressembler à ceci :</p>
+
+        <ol>
+          <li><strong>Must have</strong> : créer un compte, publier ou consulter une demande, contacter l'autre partie.</li>
+          <li><strong>Should have</strong> : notifications par e-mail, recherche avec filtres.</li>
+          <li><strong>Could have</strong> : avis, messagerie intégrée, application mobile.</li>
+          <li><strong>Won't have pour l'instant</strong> : paiement en ligne, tableau de bord statistique.</li>
+        </ol>
+
+        <p>Ce tri est un exemple, pas une règle : le vôtre dépend de ce que vous cherchez à vérifier. Un test d'intérêt ne demande pas de paiement en ligne ; une plateforme qui vit de commissions, si.</p>
+
+        <h2 id="les-erreurs-qui-alourdissent-un-mvp">Les erreurs qui alourdissent un MVP</h2>
+
+        <ul>
+          <li><strong>Tout vouloir dès le départ.</strong> Atlassian recommande de se limiter à quelques fonctions essentielles pour satisfaire les premiers utilisateurs.</li>
+          <li><strong>Lancer sans avoir parlé aux utilisateurs.</strong> Atlassian place la découverte des difficultés des clients, par entretiens ou sondages, avant tout développement.</li>
+          <li><strong>Ne rien mesurer.</strong> Sans indicateur fixé à l'avance (inscriptions, demandes, retours), impossible de dire si la version a réussi.</li>
+          <li><strong>Construire un prototype jetable.</strong> Une première version doit tenir la route et pouvoir évoluer, sinon vous la refaites en entier.</li>
+        </ul>
+
+        <h2 id="comment-je-travaille-sur-une-premiere-version">Comment je travaille sur une première version</h2>
+
+        <p>Pour une <a href="/application-web-sur-mesure/">application web sur mesure</a>, je commence par définir avec vous les écrans et les parcours, puis je livre par étapes : une version en ligne à tester dès les premières semaines, enrichie au fil du projet. Le MVP de startup fait partie des projets que je réalise ; le prix est toujours fixé sur devis, après un premier échange gratuit. Pour comprendre ce qui fait varier le budget, lisez <a href="/blog/prix-application-web-sur-mesure/">combien coûte une application web sur mesure</a>. Et si votre idée tient dans un cahier de quelques lignes, un <a href="/blog/cahier-des-charges-site-web/">cahier des charges simple</a> vous aidera à la formuler.</p>
+
+        <h2 id="sources">Sources</h2>
+
+        <ul>
+          <li><a href="https://leanstartup.co/what-is-an-mvp/" rel="noopener">Lean Startup Co. : What is an MVP?</a> (texte d'Eric Ries, republié le 28 février 2024, consulté le 9 décembre 2026)</li>
+          <li><a href="https://www.shopify.com/fr/blog/produit-minimum-viable" rel="noopener">Shopify France : Qu'est-ce qu'un produit minimum viable ?</a> (publié le 10 décembre 2024, consulté le 9 décembre 2026)</li>
+          <li><a href="https://www.productplan.com/glossary/moscow-prioritization/" rel="noopener">ProductPlan : MoSCoW prioritization</a> (consulté le 9 décembre 2026)</li>
+          <li><a href="https://www.atlassian.com/fr/agile/product-management/minimum-viable-product" rel="noopener">Atlassian : Qu'est-ce qu'un produit minimum viable ?</a> (consulté le 9 décembre 2026)</li>
+        </ul>
+
+        <h2>À lire aussi</h2>
+        <ul>
+          <li><a href="/blog/prix-application-web-sur-mesure/">Combien coûte une application web sur mesure ?</a></li>
+          <li><a href="/blog/cahier-des-charges-site-web/">Cahier des charges d'un site web : modèle et erreurs à éviter</a></li>
+        </ul>
+
+        <aside class="art-cta">
+          <h2>Une idée d'application à tester ?</h2>
+          <p>Décrivez votre idée et le problème qu'elle résout. Nous voyons ensemble ce qu'il faut pour une première version utilisable, et si une version plus légère suffirait pour commencer.</p>
+          <a class="btn" href="#contact">Parler de mon MVP</a>
+        </aside>
+      </div>
+    </div>
+  </article>
+
+  <!-- CONTACT -->
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <h2>Une idée d'application à tester ?</h2>
+      <p style="margin-top:16px;max-width:52ch">Réponse sous 24 h en semaine. Décrivez votre besoin en quelques lignes, je vous dis ce qui est faisable, en combien de temps et pour quel prix.</p>
+      <form class="cform" id="cform" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="1e90bb98-832b-46aa-9f76-d436bba213b8">
+        <input type="hidden" name="subject" value="Nouveau message depuis mouniroucisse.fr (Article mvp-startup-par-ou-commencer)">
+        <input type="hidden" name="from_name" value="Portfolio mouniroucisse.fr">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas cocher (anti-spam)">
+        <div class="row">
+          <label>Nom<input type="text" name="name" required autocomplete="name"></label>
+          <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Votre projet en quelques mots<textarea name="message" required placeholder="Ex. : une plateforme qui met en relation des artisans et des particuliers pour des petits travaux."></textarea></label>
+        <button class="btn" type="submit">Envoyer le message</button>
+        <p class="legal">Vos informations servent uniquement à vous répondre et ne sont jamais transmises à des tiers. <a href="/mentions-legales.html">Données personnelles et mentions légales</a></p>
+        <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
+      </form>
+      <p style="margin:30px 0 8px">
+        <a class="mail" id="mail" href="mailto:contact@mouniroucisse.fr">contact@mouniroucisse.fr</a>
+        <span class="copied" id="copied">Copié</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:contact@mouniroucisse.fr?subject=Projet%20web">Écrire un mail</a>
+        <button class="btn ghost" id="copy">Copier l'adresse</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/mounirou-cisse-a86a4a1a1/" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://www.malt.fr/profile/mouniroucisse" rel="noopener">Malt</a>
+        <a class="btn ghost" href="https://github.com/Mounirou19" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.instagram.com/mounirou6c/" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Mounirou Cissé — Développeur web freelance, Île-de-France</span>
+  <span><a href="/creation-site-vitrine/">Site vitrine</a> · <a href="/application-web-sur-mesure/">Application web</a> · <a href="/automatisation-n8n/">Automatisation n8n</a> · <a href="/maintenance-site-web/">Maintenance</a> · <a href="/developpeur-web-freelance/">Développeur freelance</a> · <a href="/diagnostic-facture-electronique/">Diagnostic facture électronique</a> · <a href="/blog/">Conseils</a> · <a href="/mentions-legales.html">Mentions légales</a></span>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
