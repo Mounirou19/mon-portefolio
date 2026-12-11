@@ -40,7 +40,7 @@ Des logiciels fournissent un espace client prêt à paramétrer. Deux exemples d
 | SuiteDash | 19, 49 ou 99 $ par mois selon la formule | Illimités |
 | Softr | Basic 19 $, Pro 99 $, Business 329 $ par mois, en paiement annuel | 5, 50 ou 100 |
 
-^ Tarifs relevés sur les sites des éditeurs le 11 décembre 2026. Softr indique des prix hors taxes. Ils peuvent changer.
+^ Tarifs relevés sur les sites des éditeurs en décembre 2026. Softr indique des prix hors taxes. Ils peuvent changer.
 
 Regardez surtout **ce qui est compté** : clients, membres de l'équipe, formule nécessaire pour vos fonctions. Un prix d'appel bas peut changer de palier dès que vos clients se connectent en nombre. Vérifiez aussi que l'interface est lisible en français et que vous pouvez récupérer vos données si vous partez.
 
