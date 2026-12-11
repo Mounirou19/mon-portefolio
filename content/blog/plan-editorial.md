@@ -33,7 +33,7 @@ Statut : `todo` → `publié` (avec la date). La tâche de publication prend la 
 | 24 | logiciel-sur-mesure-ou-saas | Logiciel sur mesure ou abonnement : comment décider ? | logiciel sur mesure ou saas | Application web | publié 2026-12-04 |
 | 25 | prix-application-web-sur-mesure | Combien coûte une application web sur mesure ? | prix application web sur mesure | Application web | publié 2026-12-07 |
 | 26 | mvp-startup-par-ou-commencer | MVP : quoi inclure dans la première version de son application | créer un mvp application web | Application web (startups) | publié 2026-12-09 |
-| 27 | espace-client-web-entreprise | Créer un espace client pour son entreprise : fonctions et coûts | créer un espace client en ligne | Application web | todo |
+| 27 | espace-client-web-entreprise | Créer un espace client pour son entreprise : fonctions et coûts | créer un espace client en ligne | Application web | publié 2026-12-11 |
 | 28 | outil-devis-factures-sur-mesure | Outil de devis et factures sur mesure ou logiciel du commerce ? | logiciel devis factures sur mesure | Application web | todo |
 | 29 | api-rest-expliquee-aux-non-techniques | C'est quoi une API ? Explication simple pour dirigeants | c'est quoi une api | Automatisation / Application | todo |
 | 30 | site-vitrine-ou-reseaux-sociaux | Site web ou réseaux sociaux : faut-il choisir ? | site web ou réseaux sociaux indépendant | Site vitrine | todo |
