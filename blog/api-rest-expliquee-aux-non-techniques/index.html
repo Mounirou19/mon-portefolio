@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C'est quoi une API ? Explication simple pour dirigeants</title>
+<meta name="description" content="C'est quoi une API ? Une explication sans jargon pour dirigeants : exemples concrets, sécurité, RGPD et questions à poser avant de connecter vos outils.">
+<link rel="canonical" href="https://mouniroucisse.fr/blog/api-rest-expliquee-aux-non-techniques/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://mouniroucisse.fr/blog/api-rest-expliquee-aux-non-techniques/">
+<meta property="og:title" content="C'est quoi une API ? Explication simple pour dirigeants">
+<meta property="og:description" content="C'est quoi une API ? Une explication sans jargon pour dirigeants : exemples concrets, sécurité, RGPD et questions à poser avant de connecter vos outils.">
+<meta property="og:image" content="https://mouniroucisse.fr/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "C'est quoi une API ? Explication simple pour dirigeants",
+    "description": "C'est quoi une API ? Une explication sans jargon pour dirigeants : exemples concrets, sécurité, RGPD et questions à poser avant de connecter vos outils.",
+    "url": "https://mouniroucisse.fr/blog/api-rest-expliquee-aux-non-techniques/",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "inLanguage": "fr-FR",
+    "mainEntityOfPage": "https://mouniroucisse.fr/blog/api-rest-expliquee-aux-non-techniques/",
+    "author": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "image": "https://mouniroucisse.fr/img/og.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://mouniroucisse.fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Conseils",
+        "item": "https://mouniroucisse.fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "C'est quoi une API ?",
+        "item": "https://mouniroucisse.fr/blog/api-rest-expliquee-aux-non-techniques/"
+      }
+    ]
+  }
+]
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="/" class="mark">Mounirou Cissé<span>.</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#offres">Prestations</a>
+      <a href="/#projets">Réalisations</a>
+      <a href="/#methode">Méthode</a>
+      <a href="/#apropos">À propos</a>
+      <a href="/blog/">Conseils</a>
+      <a href="/plans/">Plans</a>
+      <a href="/#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="sec article">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/blog/">Conseils</a> › C'est quoi une API ?</nav>
+      <header class="art-head">
+        <h1>C'est quoi une API ? Explication simple pour dirigeants</h1>
+        <p class="lede">« Est-ce que votre logiciel a une API ? » La réponse décide souvent de ce que vous pourrez automatiser, ou de ce que vous continuerez à recopier à la main. Voici ce que cela veut dire, sans jargon.</p>
+        <div class="byline">
+          <img src="/img/photo.jpg" alt="" width="40" height="40">
+          <span>Par <strong>Mounirou Cissé</strong>, développeur web freelance · <time datetime="2026-12-16">16 décembre 2026</time> · 5 min de lecture</span>
+        </div>
+      </header>
+
+      <div class="art-body">
+        <h2 id="la-reponse-en-une-phrase">La réponse en une phrase</h2>
+
+        <p>Une API (en français, « interface de programmation applicative ») est une <strong>porte d'entrée prévue pour les logiciels</strong> : elle permet à un programme de demander des informations à un autre, ou de lui en transmettre, selon des règles écrites à l'avance.</p>
+
+        <p>Vous, vous utilisez un logiciel avec des écrans et des boutons. Un autre logiciel, lui, ne clique pas : il passe par l'API.</p>
+
+        <h2 id="l-image-du-guichet">L'image du guichet</h2>
+
+        <p>Imaginez le guichet d'une administration. Vous n'entrez pas dans les archives pour chercher un dossier. Vous remplissez une demande précise, le guichet vérifie que vous y avez droit, puis vous remet la réponse.</p>
+
+        <p>Une API fonctionne de la même façon, en quatre temps :</p>
+
+        <ol>
+          <li><strong>La demande</strong> : « donne-moi la fiche du client n° 125 » ou « crée cette facture ».</li>
+          <li><strong>Le contrôle</strong> : souvent, une clé d'accès prouve que le demandeur est autorisé.</li>
+          <li><strong>La réponse</strong> : des données structurées, que la machine sait lire, ou un message d'erreur.</li>
+          <li><strong>Le mode d'emploi</strong> : la documentation, qui décrit les demandes possibles et leur format.</li>
+        </ol>
+
+        <p>Vous entendrez souvent parler d'<strong>API REST</strong>. C'est une façon très répandue de construire ces échanges, avec les mêmes mécanismes que le web : des adresses et des requêtes. Vous n'avez pas besoin d'en savoir plus pour décider.</p>
+
+        <h2 id="trois-exemples-concrets">Trois exemples concrets</h2>
+
+        <h3 id="retrouver-une-entreprise-a-partir-de-son-siren">Retrouver une entreprise à partir de son SIREN</h3>
+
+        <p>L'Insee propose une <strong>API Sirene</strong> pour interroger le répertoire des entreprises et des établissements. Un formulaire ou un logiciel de gestion peut ainsi préremplir la fiche d'un client professionnel à partir de son SIREN, au lieu de tout ressaisir. L'accès passe par la création d'un compte et d'une clé personnelle. Le guide de connexion de l'Insee indique une limite de 30 requêtes par minute pour l'accès public. Certaines personnes ont demandé une diffusion partielle : leurs informations ne doivent notamment pas servir à de la prospection.</p>
+
+        <h3 id="verifier-une-adresse">Vérifier une adresse</h3>
+
+        <p>L'<strong>API de géocodage de la Géoplateforme</strong> fournit des coordonnées à partir d'une adresse, ou l'inverse. Elle peut servir à contrôler une adresse de chantier ou de livraison. Son usage est limité à 50 requêtes par seconde depuis une même adresse IP.</p>
+
+        <h3 id="relier-vos-propres-outils">Relier vos propres outils</h3>
+
+        <p>Une commande passée sur votre site peut créer le client dans votre CRM, préparer la facture et vous envoyer une alerte. Des outils d'automatisation servent d'intermédiaire. Dans n8n, par exemple, le nœud « HTTP Request » permet d'appeler n'importe quelle API REST, même quand aucun connecteur dédié n'existe. Un premier cas simple est détaillé dans <a href="/blog/formulaire-vers-google-sheets-crm/">envoyer les demandes d'un formulaire vers un tableur ou un CRM</a>.</p>
+
+        <h2 id="ce-que-cela-change-pour-vous">Ce que cela change pour vous</h2>
+
+        <table>
+        <thead><tr><th>Situation</th><th>Sans API</th><th>Avec API</th></tr></thead>
+        <tbody>
+        <tr><td>Transférer une donnée</td><td>Copier-coller ou export de fichier</td><td>Envoi automatique</td></tr>
+        <tr><td>Fraîcheur des informations</td><td>Celle du dernier export</td><td>À chaque demande ou événement</td></tr>
+        <tr><td>Erreurs de saisie</td><td>Possibles à chaque recopie</td><td>Moins de ressaisie, mais des règles à bien définir</td></tr>
+        <tr><td>Entretien</td><td>Du temps humain</td><td>Une connexion à surveiller</td></tr>
+        </tbody>
+        </table>
+
+        <p>Une API n'est pas magique : elle ouvre seulement les fonctions que l'éditeur a choisi d'ouvrir. Un logiciel peut permettre de lire les factures sans permettre d'en créer.</p>
+
+        <h2 id="les-questions-a-poser-avant-de-choisir-un-logiciel">Les questions à poser avant de choisir un logiciel</h2>
+
+        <ul>
+          <li>Y a-t-il une API, et sa documentation est-elle consultable ?</li>
+          <li>Est-elle incluse dans mon abonnement, ou réservée à une offre supérieure ?</li>
+          <li>Permet-elle de <strong>lire</strong>, mais aussi de <strong>créer et modifier</strong> les données dont j'ai besoin ?</li>
+          <li>Existe-t-il une limite de requêtes ?</li>
+          <li>Y a-t-il un environnement de test avec des données fictives ?</li>
+          <li>Comment l'éditeur prévient-il quand l'API change de version ?</li>
+          <li>À défaut d'API, puis-je exporter et importer mes données ?</li>
+        </ul>
+
+        <p>Posez ces questions <strong>avant</strong> de vous engager. C'est aussi vrai pour la facturation électronique : l'administration distingue les plateformes agréées, seules habilitées à transmettre et recevoir les factures électroniques pour votre compte auprès de vos partenaires, et les « solutions compatibles », qui ne le sont pas. Demandez à votre éditeur comment son logiciel est raccordé.</p>
+
+        <h2 id="securite-et-rgpd-les-regles-de-base">Sécurité et RGPD : les règles de base</h2>
+
+        <p>Dès qu'une API fait circuler des données personnelles (noms, e-mails, adresses), le RGPD s'applique. La CNIL considère que les API peuvent contribuer à fiabiliser, sécuriser et réduire au nécessaire les échanges, à condition de prendre des précautions :</p>
+
+        <ul>
+          <li>ne partager que les <strong>données strictement nécessaires</strong>, aux seules personnes et pour les seules finalités prévues ;</li>
+          <li>protéger les <strong>clés d'accès</strong> (un coffre-fort numérique, pas un e-mail ni un fichier partagé) ;</li>
+          <li>garder des <strong>journaux</strong> pour tracer les échanges et repérer un usage anormal ;</li>
+          <li>tenir la <strong>documentation</strong> à jour ;</li>
+          <li>ne pas laisser actives d'anciennes versions devenues insuffisamment sûres.</li>
+        </ul>
+
+        <p>Demandez à votre prestataire où sont rangées les clés, qui y a accès et comment les révoquer. Pour un traitement sensible, faites valider le montage par la personne chargée de la protection des données ou par un juriste.</p>
+
+        <h2 id="et-quand-il-n-y-a-pas-d-api">Et quand il n'y a pas d'API ?</h2>
+
+        <p>Il reste l'import et l'export de fichiers, un connecteur déjà prévu par l'éditeur, ou le changement d'outil. Lire les écrans d'un logiciel par un robot est généralement fragile : un bouton déplacé suffit à tout bloquer.</p>
+
+        <p>Si vos logiciels proposent une API, une <a href="/automatisation-n8n/">automatisation n8n</a> suffit souvent : comptez 300 à 1 500 € selon la complexité. Pour choisir l'outil, voyez <a href="/blog/n8n-zapier-make-comparatif/">n8n, Zapier ou Make</a>. Si vous avez besoin d'écrans, de comptes utilisateurs ou de règles propres à votre métier, il s'agit plutôt d'une <a href="/application-web-sur-mesure/">application web sur mesure</a>, sur devis. Dans les deux cas, prévoyez un suivi : une connexion peut cesser de fonctionner quand un des deux côtés évolue. La maintenance démarre à 50 € par mois.</p>
+
+        <h2 id="sources">Sources</h2>
+
+        <ul>
+          <li><a href="https://www.cnil.fr/fr/securite-api-interfaces-de-programmation-applicative" rel="noopener">CNIL : sécurité des API, interfaces de programmation applicative (14 mars 2024)</a> (consulté le 16 décembre 2026)</li>
+          <li><a href="https://www.cnil.fr/fr/api-les-recommandations-de-la-cnil-sur-le-partage-de-donnees" rel="noopener">CNIL : API, les recommandations sur le partage de données (24 novembre 2023)</a> (consulté le 16 décembre 2026)</li>
+          <li><a href="https://www.data.gouv.fr/dataservices/api-sirene-open-data" rel="noopener">data.gouv.fr : API Sirene open data (Insee)</a> (consulté le 16 décembre 2026)</li>
+          <li><a href="https://static.insee.fr/api-sirene/Insee_API_publique_modalites_connexion.pdf" rel="noopener">Insee : utiliser les API de l'Insee, première connexion</a> (consulté le 16 décembre 2026)</li>
+          <li><a href="https://www.data.gouv.fr/dataservices/api-geoplateforme-geocodage" rel="noopener">data.gouv.fr : API Géoplateforme, géocodage</a> (consulté le 16 décembre 2026)</li>
+          <li><a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest" rel="noopener">n8n Docs : nœud HTTP Request</a> (consulté le 16 décembre 2026)</li>
+          <li><a href="https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees" rel="noopener">impots.gouv.fr : facturation électronique et plateformes agréées</a> (consulté le 16 décembre 2026)</li>
+        </ul>
+
+        <h2>À lire aussi</h2>
+        <ul>
+          <li><a href="/blog/formulaire-vers-google-sheets-crm/">Envoyer automatiquement les demandes d'un formulaire vers un tableur ou un CRM</a></li>
+          <li><a href="/blog/n8n-zapier-make-comparatif/">n8n, Zapier ou Make : quel outil d'automatisation choisir ?</a></li>
+        </ul>
+
+        <aside class="art-cta">
+          <h2>Vos outils ne se parlent pas ?</h2>
+          <p>Listez les logiciels que vous utilisez et ce que vous recopiez de l'un à l'autre. Je vous dis ce qui peut être connecté et comment.</p>
+          <a class="btn" href="#contact">Décrire mon besoin</a>
+        </aside>
+      </div>
+    </div>
+  </article>
+
+  <!-- CONTACT -->
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <h2>Vos outils ne se parlent pas ?</h2>
+      <p style="margin-top:16px;max-width:52ch">Réponse sous 24 h en semaine. Décrivez votre besoin en quelques lignes, je vous dis ce qui est faisable, en combien de temps et pour quel prix.</p>
+      <form class="cform" id="cform" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="1e90bb98-832b-46aa-9f76-d436bba213b8">
+        <input type="hidden" name="subject" value="Nouveau message depuis mouniroucisse.fr (Article api-rest-expliquee-aux-non-techniques)">
+        <input type="hidden" name="from_name" value="Portfolio mouniroucisse.fr">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas cocher (anti-spam)">
+        <div class="row">
+          <label>Nom<input type="text" name="name" required autocomplete="name"></label>
+          <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Votre projet en quelques mots<textarea name="message" required placeholder="Ex. : je recopie les commandes de mon site dans mon logiciel de facturation, puis dans un tableur de suivi."></textarea></label>
+        <button class="btn" type="submit">Envoyer le message</button>
+        <p class="legal">Vos informations servent uniquement à vous répondre et ne sont jamais transmises à des tiers. <a href="/mentions-legales.html">Données personnelles et mentions légales</a></p>
+        <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
+      </form>
+      <p style="margin:30px 0 8px">
+        <a class="mail" id="mail" href="mailto:contact@mouniroucisse.fr">contact@mouniroucisse.fr</a>
+        <span class="copied" id="copied">Copié</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:contact@mouniroucisse.fr?subject=Projet%20web">Écrire un mail</a>
+        <button class="btn ghost" id="copy">Copier l'adresse</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/mounirou-cisse-a86a4a1a1/" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://www.malt.fr/profile/mouniroucisse" rel="noopener">Malt</a>
+        <a class="btn ghost" href="https://github.com/Mounirou19" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.instagram.com/mounirou6c/" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Mounirou Cissé — Développeur web freelance, Île-de-France</span>
+  <span><a href="/creation-site-vitrine/">Site vitrine</a> · <a href="/application-web-sur-mesure/">Application web</a> · <a href="/automatisation-n8n/">Automatisation n8n</a> · <a href="/maintenance-site-web/">Maintenance</a> · <a href="/developpeur-web-freelance/">Développeur freelance</a> · <a href="/diagnostic-facture-electronique/">Diagnostic facture électronique</a> · <a href="/blog/">Conseils</a> · <a href="/mentions-legales.html">Mentions légales</a></span>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
