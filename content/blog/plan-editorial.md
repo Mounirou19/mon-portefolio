@@ -36,4 +36,16 @@ Statut : `todo` → `publié` (avec la date). La tâche de publication prend la 
 | 27 | espace-client-web-entreprise | Créer un espace client pour son entreprise : fonctions et coûts | créer un espace client en ligne | Application web | publié 2026-12-11 |
 | 28 | outil-devis-factures-sur-mesure | Outil de devis et factures sur mesure ou logiciel du commerce ? | logiciel devis factures sur mesure | Application web | publié 2026-12-14 |
 | 29 | api-rest-expliquee-aux-non-techniques | C'est quoi une API ? Explication simple pour dirigeants | c'est quoi une api | Automatisation / Application | publié 2026-12-16 |
-| 30 | site-vitrine-ou-reseaux-sociaux | Site web ou réseaux sociaux : faut-il choisir ? | site web ou réseaux sociaux indépendant | Site vitrine | todo |
+| 30 | site-vitrine-ou-reseaux-sociaux | Site web ou réseaux sociaux : faut-il choisir ? | site web ou réseaux sociaux indépendant | Site vitrine | publié 2026-12-18 |
+| 31 | securiser-site-web-petite-entreprise | Sécuriser le site d'une petite entreprise : les 6 réflexes de base | sécuriser site web TPE | Maintenance | todo |
+| 32 | politique-confidentialite-site-vitrine | Politique de confidentialité d'un site vitrine : quoi écrire quand on a un formulaire | politique de confidentialité site vitrine | Site vitrine | todo |
+| 33 | accessibilite-site-web-tpe | Accessibilité d'un site web : ce qui s'applique (ou non) à une TPE, à vérifier sur sources officielles | accessibilité site web obligation TPE | Site vitrine | todo |
+| 34 | choisir-hebergement-site-web | Choisir son hébergement web : mutualisé, VPS ou hébergeur statique | choisir hébergement site web | Site vitrine / Maintenance | todo |
+| 35 | quitter-wix-pour-site-sur-mesure | Quitter Wix ou un site à faire soi-même : quand et comment migrer | migrer site wix | Site vitrine / Refonte | todo |
+| 36 | facture-electronique-erreurs-a-eviter | Facture électronique : les erreurs fréquentes à éviter dans les premiers mois | facture électronique erreurs | Diagnostic facture électronique | todo |
+| 37 | automatiser-facturation-pme | Automatiser sa facturation : du devis accepté à la facture envoyée | automatiser facturation PME | Automatisation n8n | todo |
+| 38 | automatiser-prise-de-rendez-vous | Prise de rendez-vous en ligne : l'automatiser sans perdre le contact | prise de rendez-vous en ligne indépendant | Automatisation n8n | todo |
+| 39 | collecter-avis-google-clients | Collecter des avis Google : une méthode simple et ce qu'il faut éviter | collecter avis google clients | Site vitrine / Automatisation | todo |
+| 40 | tableau-de-bord-pme-donnees-dispersees | Un tableau de bord pour sa PME quand les données sont éparpillées | tableau de bord PME sur mesure | Application web | todo |
+
+Remarque (18/12/2026) : les lignes 31 à 40 ont été proposées à partir des offres du site, des lacunes du catalogue d'articles et des chiffres de l'Afnic (sauvegardes et mises à jour peu appliquées). Elles ne reposent pas sur des volumes de recherche mesurés : à confirmer avec Search Console. Les sujets réglementaires (33, 36) exigent une vérification sur sources officielles le jour de la rédaction.
