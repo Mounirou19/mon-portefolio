@@ -10,12 +10,15 @@ if (UMAMI_ID) {
 }
 const track = (name, data) => { try { window.umami?.track(name, data); } catch (e) {} };
 
+/* ---- langue de la page (fr par défaut, en sous /en/) ---- */
+const EN = document.documentElement.lang === 'en';
+
 /* ---- menu mobile ---- */
 const burger = document.getElementById('burger'), nav = document.getElementById('nav');
 burger.addEventListener('click', () => {
   const open = nav.classList.toggle('open');
   burger.setAttribute('aria-expanded', open);
-  burger.textContent = open ? 'Fermer' : 'Menu';
+  burger.textContent = open ? (EN ? 'Close' : 'Fermer') : 'Menu';
 });
 nav.addEventListener('click', e => {
   if (e.target.tagName === 'A') { nav.classList.remove('open'); burger.textContent = 'Menu'; burger.setAttribute('aria-expanded','false'); }
@@ -23,7 +26,7 @@ nav.addEventListener('click', e => {
 
 /* ---- pipeline (accueil uniquement) ---- */
 if (document.getElementById('panel')) {
-const STAGES = [
+const STAGES_FR = [
   {
     title:"Formulaire",
     text:"Une page, un objectif, un formulaire court. Les champs sont validés côté navigateur avant l'envoi, et la source de la campagne est conservée avec le contact.",
@@ -53,6 +56,37 @@ const STAGES = [
     code:'Webhook → Filtrer statut\n  ├─ valide  → Mail de bienvenue\n  │           → Ligne ajoutée au suivi\n  └─ rejeté  → Alerte à l\'équipe'
   }
 ];
+const STAGES_EN = [
+  {
+    title:"Form",
+    text:"One page, one goal, one short form. Fields are validated in the browser before sending, and the campaign source is kept with the contact.",
+    list:["Loads in under a second on mobile","Live field validation","Traffic source tracked through to the lead"],
+    cap:"What the form sends",
+    code:'POST /api/lead\n{\n  <span class="k">"name"</span>: "Smith",\n  <span class="k">"phone"</span>: "+33612345678",\n  <span class="k">"zip"</span>: "93120",\n  <span class="k">"campaign"</span>: "ac-summer-93",\n  <span class="k">"consent"</span>: true\n}'
+  },
+  {
+    title:"Validation",
+    text:"An invalid lead costs more than a lost one. Phone format, valid postcode, duplicates over the last thirty days: everything is checked before it goes out.",
+    list:["Phone and email normalised","Duplicates filtered out and logged","Consent timestamped and stored"],
+    cap:"Check result",
+    code:'{\n  <span class="k">"status"</span>: "valid",\n  <span class="k">"phone_normalised"</span>: "0612345678",\n  <span class="k">"duplicate"</span>: false,\n  <span class="k">"score"</span>: 92\n}'
+  },
+  {
+    title:"Delivery",
+    text:"Every recipient has its own requirements: API call, SFTP file drop, webhook. The lead is reformatted for each one, and failures are retried, then reported.",
+    list:["REST API, SFTP or webhook","Automatic retry on failure","Instant alert if the feed stops"],
+    cap:"Uploading the lead file",
+    code:'sftp&gt; put leads_2026-09-07.csv /in/\n\n<span class="k">200</span> 1 lead accepted\n<span class="k">200</span> acknowledgement received\n<span class="k">ok</span>  feed closed'
+  },
+  {
+    title:"Follow-up",
+    text:"The lead arrives: the follow-up goes out, the dashboard updates. You see how many contacts came in, how many were delivered, and where things get stuck, without opening a single technical tool.",
+    list:["Automatic follow-up by email or SMS","Dashboard of delivered volumes","Rejections visible and fixable"],
+    cap:"n8n workflow triggered",
+    code:'Webhook → Filter status\n  ├─ valid    → Welcome email\n  │            → Row added to tracker\n  └─ rejected → Alert the team'
+  }
+];
+const STAGES = EN ? STAGES_EN : STAGES_FR;
 const tabs = [...document.querySelectorAll('.node')];
 const el = { title:'d-title', text:'d-text', list:'d-list', cap:'d-cap', code:'d-code' };
 for (const k in el) el[k] = document.getElementById(el[k]);
@@ -116,7 +150,7 @@ if (form) {
 form?.addEventListener('submit', async e => {
   e.preventDefault();
   const btn = form.querySelector('button');
-  btn.disabled = true; fstatus.className = 'fstatus'; fstatus.textContent = 'Envoi en cours…';
+  btn.disabled = true; fstatus.className = 'fstatus'; fstatus.textContent = EN ? 'Sending…' : 'Envoi en cours…';
   const body = new FormData(form);
   body.append('page', location.pathname);
   try {
@@ -128,10 +162,14 @@ form?.addEventListener('submit', async e => {
     form.reset();
     track('contact-envoye', { page: location.pathname });
     fstatus.className = 'fstatus ok';
-    fstatus.textContent = 'Merci, votre message est bien parti. Je vous réponds sous 24 h en semaine.';
+    fstatus.textContent = EN
+      ? "Thanks, your message has been sent. I'll reply within 24 hours on weekdays."
+      : 'Merci, votre message est bien parti. Je vous réponds sous 24 h en semaine.';
   } catch (err) {
     fstatus.className = 'fstatus err';
-    fstatus.textContent = "L'envoi a échoué. Écrivez-moi directement à contact@mouniroucisse.fr.";
+    fstatus.textContent = EN
+      ? 'Sending failed. Please email me directly at contact@mouniroucisse.fr.'
+      : "L'envoi a échoué. Écrivez-moi directement à contact@mouniroucisse.fr.";
   }
   btn.disabled = false;
 });
