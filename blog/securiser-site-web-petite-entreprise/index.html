@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sécuriser un site web de TPE : les 6 réflexes de base</title>
+<meta name="description" content="Mises à jour, mots de passe, sauvegardes, HTTPS, accès, nom de domaine : les 6 réflexes pour sécuriser le site d'une TPE, et quoi faire en cas de piratage.">
+<link rel="canonical" href="https://mouniroucisse.fr/blog/securiser-site-web-petite-entreprise/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://mouniroucisse.fr/blog/securiser-site-web-petite-entreprise/">
+<meta property="og:title" content="Sécuriser un site web de TPE : les 6 réflexes de base">
+<meta property="og:description" content="Mises à jour, mots de passe, sauvegardes, HTTPS, accès, nom de domaine : les 6 réflexes pour sécuriser le site d'une TPE, et quoi faire en cas de piratage.">
+<meta property="og:image" content="https://mouniroucisse.fr/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Sécuriser le site d'une petite entreprise : les 6 réflexes de base",
+    "description": "Mises à jour, mots de passe, sauvegardes, HTTPS, accès, nom de domaine : les 6 réflexes pour sécuriser le site d'une TPE, et quoi faire en cas de piratage.",
+    "url": "https://mouniroucisse.fr/blog/securiser-site-web-petite-entreprise/",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "inLanguage": "fr-FR",
+    "mainEntityOfPage": "https://mouniroucisse.fr/blog/securiser-site-web-petite-entreprise/",
+    "author": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "image": "https://mouniroucisse.fr/img/og.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://mouniroucisse.fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Conseils",
+        "item": "https://mouniroucisse.fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sécuriser son site web",
+        "item": "https://mouniroucisse.fr/blog/securiser-site-web-petite-entreprise/"
+      }
+    ]
+  }
+]
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="/" class="mark">Mounirou Cissé<span>.</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#offres">Prestations</a>
+      <a href="/#projets">Réalisations</a>
+      <a href="/#methode">Méthode</a>
+      <a href="/#apropos">À propos</a>
+      <a href="/blog/">Conseils</a>
+      <a href="/plans/">Plans</a>
+      <a href="/#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="sec article">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/blog/">Conseils</a> › Sécuriser son site web</nav>
+      <header class="art-head">
+        <h1>Sécuriser le site d'une petite entreprise : les 6 réflexes de base</h1>
+        <p class="lede">Vous n'avez pas besoin d'être informaticien pour éviter les erreurs les plus courantes. Voici six réflexes, ce que vous pouvez vérifier vous-même et ce qu'il faut demander à votre prestataire.</p>
+        <div class="byline">
+          <img src="/img/photo.jpg" alt="" width="40" height="40">
+          <span>Par <strong>Mounirou Cissé</strong>, développeur web freelance · <time datetime="2026-12-21">21 décembre 2026</time> · 5 min de lecture</span>
+        </div>
+      </header>
+
+      <div class="art-body">
+        <h2 id="pourquoi-une-petite-structure-est-concernee">Pourquoi une petite structure est concernée</h2>
+
+        <p>La CNIL le rappelle : les risques liés au numérique concernent toutes les entreprises, quels que soient leur taille et leur secteur, et les attaquants privilégient souvent les attaques les plus faciles à réaliser.</p>
+
+        <p>Du côté des demandes d'aide, Cybermalveillance.gouv.fr indique que le piratage de compte a été en 2025 la première menace pour les entreprises et associations (21 % des parcours d'assistance), devant l'hameçonnage (16 %). Ces chiffres ne portent pas seulement sur les sites web, mais le compte qui administre votre site, votre hébergement ou votre nom de domaine est un compte comme un autre.</p>
+
+        <p>Les six réflexes ci-dessous ne rendent pas un site inviolable. Ils ferment les portes les plus évidentes.</p>
+
+        <h2 id="1-mettre-a-jour-sans-attendre">1. Mettre à jour sans attendre</h2>
+
+        <p>Selon Cybermalveillance.gouv.fr, une grande majorité des attaques de sites est rendue possible par des failles que les éditeurs ont souvent déjà corrigées, mais dont le correctif n'a pas été installé à temps. Cela vise le système de gestion de contenu (WordPress, Joomla), ses extensions, la base de données et le serveur.</p>
+
+        <ul>
+          <li>Activez les mises à jour automatiques quand c'est possible.</li>
+          <li>Supprimez les extensions que vous n'utilisez pas.</li>
+          <li>Avant d'en ajouter une, regardez la date de sa dernière mise à jour : si elle remonte à plusieurs années, elle n'est probablement plus maintenue.</li>
+          <li>Téléchargez-les uniquement depuis le site officiel de l'éditeur.</li>
+        </ul>
+
+        <h2 id="2-proteger-les-comptes-mot-de-passe-et-double-authentification">2. Protéger les comptes : mot de passe et double authentification</h2>
+
+        <p>Administration du site, hébergeur, registraire du nom de domaine et boîte e-mail liée à ces services : chacun doit avoir son propre mot de passe. La CNIL donne comme exemple de bon mot de passe au moins 12 caractères mêlant minuscules, majuscules, chiffres et caractères spéciaux. Un gestionnaire de mots de passe évite d'avoir à tous les retenir.</p>
+
+        <p>Activez la double authentification partout où elle est proposée. Un mot de passe volé ne suffit alors plus pour entrer.</p>
+
+        <h2 id="3-sauvegarder-puis-tester-la-restauration">3. Sauvegarder, puis tester la restauration</h2>
+
+        <p>Il faut sauvegarder les fichiers du site, sa configuration et sa base de données. La CNIL recommande de conserver une sauvegarde « hors de la société », et Cybermalveillance.gouv.fr conseille de déconnecter le support de sauvegarde après usage pour qu'il ne soit pas touché par une attaque.</p>
+
+        <p>Le point souvent oublié : <strong>restaurez une sauvegarde de temps en temps</strong>. Vous saurez ainsi qu'elle fonctionne, et combien de temps il faut pour remettre le site en ligne.</p>
+
+        <h2 id="4-passer-tout-le-site-en-https">4. Passer tout le site en HTTPS</h2>
+
+        <p>Le HTTPS chiffre les échanges entre le visiteur et votre site. La CNIL recommande de le rendre obligatoire sur les pages de connexion et sur celles qui affichent ou transmettent des données personnelles, un formulaire de contact par exemple. Cybermalveillance.gouv.fr recommande de configurer le serveur pour n'utiliser que ce protocole.</p>
+
+        <p>À vérifier : tapez l'adresse de votre site avec « http:// » au début. Vous devez être renvoyé vers la version « https:// ».</p>
+
+        <h2 id="5-limiter-les-acces">5. Limiter les accès</h2>
+
+        <ul>
+          <li>Un compte par personne, pas de compte « admin » partagé.</li>
+          <li>Le rôle administrateur réservé à ceux qui en ont réellement besoin ; les autres ont des droits limités à leur tâche.</li>
+          <li>Les accès d'un ancien salarié, d'un stagiaire ou d'un prestataire sont retirés dès la fin de la mission.</li>
+        </ul>
+
+        <p>Côté données, demandez le moins possible dans vos formulaires. La CNIL le résume bien : les données que vous ne possédez pas ne peuvent pas être volées.</p>
+
+        <h2 id="6-proteger-le-nom-de-domaine-et-surveiller">6. Protéger le nom de domaine et surveiller</h2>
+
+        <p>Si vous oubliez de renouveler votre nom de domaine, il peut être libéré puis repris par un tiers. Notez l'échéance, activez le renouvellement automatique et vérifiez le moyen de paiement. Pour aller plus loin, Cybermalveillance.gouv.fr cite le verrou de registre (.FR Lock pour un domaine en .fr) et DNSSEC. L'article <a href="/blog/choisir-nom-de-domaine/">choisir son nom de domaine</a> traite aussi de la question de son titulaire.</p>
+
+        <p>Surveillez enfin ce qui se passe sur le site : connexions à l'administration, fichiers ou pages que personne n'a ajoutés, formulaire qui cesse de fonctionner.</p>
+
+        <h2 id="la-liste-a-verifier-avec-votre-prestataire">La liste à vérifier avec votre prestataire</h2>
+
+        <table>
+        <thead><tr><th>Question à poser</th><th>Réponse attendue</th></tr></thead>
+        <tbody>
+        <tr><td>Qui applique les mises à jour, et à quelle fréquence ?</td><td>Un nom et un rythme précis</td></tr>
+        <tr><td>Où sont stockées les sauvegardes ?</td><td>Ailleurs que sur le serveur du site</td></tr>
+        <tr><td>Quand a-t-on restauré une sauvegarde pour la dernière fois ?</td><td>Une date</td></tr>
+        <tr><td>La double authentification est-elle active ?</td><td>Oui, sur le site, l'hébergeur et le domaine</td></tr>
+        <tr><td>Qui possède les accès et le nom de domaine ?</td><td>Vous</td></tr>
+        </tbody>
+        </table>
+
+        <h2 id="site-pirate-que-faire">Site piraté : que faire ?</h2>
+
+        <ol>
+          <li>Contactez votre prestataire, ou demandez de l'aide sur <a href="https://17cyber.gouv.fr/" rel="noopener">17cyber.gouv.fr</a>.</li>
+          <li>Conservez les preuves (captures d'écran, messages reçus, journaux de connexion) et ne payez pas de rançon.</li>
+          <li>Changez les mots de passe depuis un appareil sain, puis faites corriger la faille avant de remettre le site en service.</li>
+          <li>Si des données personnelles sont touchées, documentez l'incident. S'il présente un risque pour les personnes concernées, vous devez le notifier à la CNIL dans les meilleurs délais, si possible sous 72 heures. En cas de risque élevé, il faut aussi informer ces personnes.</li>
+        </ol>
+
+        <p>La CNIL conseille également de déposer plainte quand la violation fait suite à une cyberattaque.</p>
+
+        <h2 id="et-si-vous-n-avez-pas-le-temps">Et si vous n'avez pas le temps ?</h2>
+
+        <p>Ces tâches sont simples, mais elles reviennent tous les mois. Vous pouvez les confier à quelqu'un : mon offre de <a href="/maintenance-site-web/">maintenance de site web</a> comprend les mises à jour de sécurité, les sauvegardes et la surveillance, à partir de 50 €/mois et sans durée minimale. L'audit de départ et les éventuelles corrections font l'objet d'un devis séparé. Pour comparer les formules du marché, lisez <a href="/blog/maintenance-site-web-prix/">maintenance de site web : contenu et prix</a>.</p>
+
+        <h2 id="sources">Sources</h2>
+
+        <ul>
+          <li><a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/securisation-sites-internet" rel="noopener">Cybermalveillance.gouv.fr, Comment sécuriser son site Internet ? (mis à jour le 6 mai 2026, consulté le 21 décembre 2026)</a></li>
+          <li><a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/top10-cybermalveillances-professionnels-2025" rel="noopener">Cybermalveillance.gouv.fr, Principales cybermalveillances visant les professionnels en 2025 (mis à jour le 23 novembre 2026, consulté le 21 décembre 2026)</a></li>
+          <li><a href="https://www.cnil.fr/fr/securite-des-donnees-les-regles-essentielles" rel="noopener">CNIL, Sécurité des données : les règles essentielles (mise à jour le 19 juin 2026, consulté le 21 décembre 2026)</a></li>
+          <li><a href="https://www.cnil.fr/fr/securite-securiser-les-sites-web" rel="noopener">CNIL, Sécurité : sécuriser les sites web (consulté le 21 décembre 2026)</a></li>
+          <li><a href="https://www.cnil.fr/fr/les-conseils-de-la-cnil-pour-un-bon-mot-de-passe" rel="noopener">CNIL, Les conseils de la CNIL pour un bon mot de passe (consulté le 21 décembre 2026)</a></li>
+          <li><a href="https://www.cnil.fr/fr/notifier-une-violation-de-donnees-personnelles" rel="noopener">CNIL, Notifier une violation de données personnelles (consulté le 21 décembre 2026)</a></li>
+          <li><a href="/maintenance-site-web/">Mounirou Cissé, Maintenance de site web</a></li>
+        </ul>
+
+        <h2>À lire aussi</h2>
+        <ul>
+          <li><a href="/blog/maintenance-site-web-prix/">Maintenance de site web : ce qu'elle comprend et combien elle coûte</a></li>
+          <li><a href="/blog/wordpress-ou-site-sur-mesure/">WordPress ou site sur mesure : lequel choisir pour son activité ?</a></li>
+          <li><a href="/blog/choisir-nom-de-domaine/">Comment choisir son nom de domaine (et ne pas le regretter)</a></li>
+        </ul>
+
+        <aside class="art-cta">
+          <h2>Où en est la sécurité de votre site ?</h2>
+          <p>Un audit de départ fait le point sur les mises à jour, les sauvegardes, les formulaires et la sécurité, avec les priorités à traiter.</p>
+          <a class="btn" href="#contact">Faire le point sur mon site</a>
+        </aside>
+      </div>
+    </div>
+  </article>
+
+  <!-- CONTACT -->
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <h2>Où en est la sécurité de votre site ?</h2>
+      <p style="margin-top:16px;max-width:52ch">Réponse sous 24 h en semaine. Décrivez votre besoin en quelques lignes, je vous dis ce qui est faisable, en combien de temps et pour quel prix.</p>
+      <form class="cform" id="cform" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="1e90bb98-832b-46aa-9f76-d436bba213b8">
+        <input type="hidden" name="subject" value="Nouveau message depuis mouniroucisse.fr (Article securiser-site-web-petite-entreprise)">
+        <input type="hidden" name="from_name" value="Portfolio mouniroucisse.fr">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas cocher (anti-spam)">
+        <div class="row">
+          <label>Nom<input type="text" name="name" required autocomplete="name"></label>
+          <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Votre projet en quelques mots<textarea name="message" required placeholder="Ex. : mon site WordPress n'est plus mis à jour et je ne sais pas qui a les accès. Par quoi commencer ?"></textarea></label>
+        <button class="btn" type="submit">Envoyer le message</button>
+        <p class="legal">Vos informations servent uniquement à vous répondre et ne sont jamais transmises à des tiers. <a href="/mentions-legales.html">Données personnelles et mentions légales</a></p>
+        <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
+      </form>
+      <p style="margin:30px 0 8px">
+        <a class="mail" id="mail" href="mailto:contact@mouniroucisse.fr">contact@mouniroucisse.fr</a>
+        <span class="copied" id="copied">Copié</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:contact@mouniroucisse.fr?subject=Projet%20web">Écrire un mail</a>
+        <button class="btn ghost" id="copy">Copier l'adresse</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/mounirou-cisse-a86a4a1a1/" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://www.malt.fr/profile/mouniroucisse" rel="noopener">Malt</a>
+        <a class="btn ghost" href="https://github.com/Mounirou19" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.instagram.com/mounirou6c/" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Mounirou Cissé — Développeur web freelance, Île-de-France</span>
+  <span><a href="/creation-site-vitrine/">Site vitrine</a> · <a href="/application-web-sur-mesure/">Application web</a> · <a href="/automatisation-n8n/">Automatisation n8n</a> · <a href="/maintenance-site-web/">Maintenance</a> · <a href="/developpeur-web-freelance/">Développeur freelance</a> · <a href="/diagnostic-facture-electronique/">Diagnostic facture électronique</a> · <a href="/blog/">Conseils</a> · <a href="/mentions-legales.html">Mentions légales</a></span>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>

@@ -37,7 +37,7 @@ Statut : `todo` → `publié` (avec la date). La tâche de publication prend la 
 | 28 | outil-devis-factures-sur-mesure | Outil de devis et factures sur mesure ou logiciel du commerce ? | logiciel devis factures sur mesure | Application web | publié 2026-12-14 |
 | 29 | api-rest-expliquee-aux-non-techniques | C'est quoi une API ? Explication simple pour dirigeants | c'est quoi une api | Automatisation / Application | publié 2026-12-16 |
 | 30 | site-vitrine-ou-reseaux-sociaux | Site web ou réseaux sociaux : faut-il choisir ? | site web ou réseaux sociaux indépendant | Site vitrine | publié 2026-12-18 |
-| 31 | securiser-site-web-petite-entreprise | Sécuriser le site d'une petite entreprise : les 6 réflexes de base | sécuriser site web TPE | Maintenance | todo |
+| 31 | securiser-site-web-petite-entreprise | Sécuriser le site d'une petite entreprise : les 6 réflexes de base | sécuriser site web TPE | Maintenance | publié 2026-12-21 |
 | 32 | politique-confidentialite-site-vitrine | Politique de confidentialité d'un site vitrine : quoi écrire quand on a un formulaire | politique de confidentialité site vitrine | Site vitrine | todo |
 | 33 | accessibilite-site-web-tpe | Accessibilité d'un site web : ce qui s'applique (ou non) à une TPE, à vérifier sur sources officielles | accessibilité site web obligation TPE | Site vitrine | todo |
 | 34 | choisir-hebergement-site-web | Choisir son hébergement web : mutualisé, VPS ou hébergeur statique | choisir hébergement site web | Site vitrine / Maintenance | todo |
