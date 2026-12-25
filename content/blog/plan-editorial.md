@@ -39,7 +39,7 @@ Statut : `todo` → `publié` (avec la date). La tâche de publication prend la 
 | 30 | site-vitrine-ou-reseaux-sociaux | Site web ou réseaux sociaux : faut-il choisir ? | site web ou réseaux sociaux indépendant | Site vitrine | publié 2026-12-18 |
 | 31 | securiser-site-web-petite-entreprise | Sécuriser le site d'une petite entreprise : les 6 réflexes de base | sécuriser site web TPE | Maintenance | publié 2026-12-21 |
 | 32 | politique-confidentialite-site-vitrine | Politique de confidentialité d'un site vitrine : quoi écrire quand on a un formulaire | politique de confidentialité site vitrine | Site vitrine | publié 2026-12-23 |
-| 33 | accessibilite-site-web-tpe | Accessibilité d'un site web : ce qui s'applique (ou non) à une TPE, à vérifier sur sources officielles | accessibilité site web obligation TPE | Site vitrine | todo |
+| 33 | accessibilite-site-web-tpe | Accessibilité d'un site web : ce qui s'applique (ou non) à une TPE, à vérifier sur sources officielles | accessibilité site web obligation TPE | Site vitrine | publié 2026-12-25 |
 | 34 | choisir-hebergement-site-web | Choisir son hébergement web : mutualisé, VPS ou hébergeur statique | choisir hébergement site web | Site vitrine / Maintenance | todo |
 | 35 | quitter-wix-pour-site-sur-mesure | Quitter Wix ou un site à faire soi-même : quand et comment migrer | migrer site wix | Site vitrine / Refonte | todo |
 | 36 | facture-electronique-erreurs-a-eviter | Facture électronique : les erreurs fréquentes à éviter dans les premiers mois | facture électronique erreurs | Diagnostic facture électronique | todo |
