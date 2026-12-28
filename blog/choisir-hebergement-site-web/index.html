@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choisir son hébergement web : mutualisé, VPS ou statique</title>
+<meta name="description" content="Hébergement mutualisé, VPS, dédié, cloud ou statique : ce que chaque formule implique pour un site de TPE, les critères de choix et les obligations à connaître.">
+<link rel="canonical" href="https://mouniroucisse.fr/blog/choisir-hebergement-site-web/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://mouniroucisse.fr/blog/choisir-hebergement-site-web/">
+<meta property="og:title" content="Choisir son hébergement web : mutualisé, VPS ou statique">
+<meta property="og:description" content="Hébergement mutualisé, VPS, dédié, cloud ou statique : ce que chaque formule implique pour un site de TPE, les critères de choix et les obligations à connaître.">
+<meta property="og:image" content="https://mouniroucisse.fr/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Choisir son hébergement web : mutualisé, VPS ou hébergeur statique",
+    "description": "Hébergement mutualisé, VPS, dédié, cloud ou statique : ce que chaque formule implique pour un site de TPE, les critères de choix et les obligations à connaître.",
+    "url": "https://mouniroucisse.fr/blog/choisir-hebergement-site-web/",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "inLanguage": "fr-FR",
+    "mainEntityOfPage": "https://mouniroucisse.fr/blog/choisir-hebergement-site-web/",
+    "author": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Mounirou Cissé",
+      "url": "https://mouniroucisse.fr/",
+      "image": "https://mouniroucisse.fr/img/photo.jpg"
+    },
+    "image": "https://mouniroucisse.fr/img/og.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://mouniroucisse.fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Conseils",
+        "item": "https://mouniroucisse.fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Choisir son hébergement web",
+        "item": "https://mouniroucisse.fr/blog/choisir-hebergement-site-web/"
+      }
+    ]
+  }
+]
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="/" class="mark">Mounirou Cissé<span>.</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/#offres">Prestations</a>
+      <a href="/#projets">Réalisations</a>
+      <a href="/#methode">Méthode</a>
+      <a href="/#apropos">À propos</a>
+      <a href="/blog/">Conseils</a>
+      <a href="/plans/">Plans</a>
+      <a href="/#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="sec article">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/blog/">Conseils</a> › Choisir son hébergement web</nav>
+      <header class="art-head">
+        <h1>Choisir son hébergement web : mutualisé, VPS ou hébergeur statique</h1>
+        <p class="lede">Pour un site vitrine, la bonne question n'est pas « quel est le serveur le plus puissant ? » mais « qui s'occupe de quoi, et que se passe-t-il en cas de panne ? ». Voici comment comparer les formules sans vous perdre.</p>
+        <div class="byline">
+          <img src="/img/photo.jpg" alt="" width="40" height="40">
+          <span>Par <strong>Mounirou Cissé</strong>, développeur web freelance · <time datetime="2026-12-28">28 décembre 2026</time> · 6 min de lecture</span>
+        </div>
+      </header>
+
+      <div class="art-body">
+        <h2 id="ce-que-fait-reellement-un-hebergeur">Ce que fait réellement un hébergeur</h2>
+
+        <p>Un site web est un ensemble de fichiers (et parfois une base de données) stockés sur un serveur, qui répond chaque fois qu'un visiteur tape votre adresse. Un hébergeur loue ce serveur et, selon la formule, s'occupe aussi de sa maintenance, de sa sécurité et d'une partie des sauvegardes. OVHcloud le résume ainsi : l'hébergeur facilite la publication, la maintenance, la sécurisation et la sauvegarde du site.</p>
+
+        <p>La nuance qui compte : dans la plupart des cas, d'après OVHcloud, le client reste responsable de la gestion de ses sauvegardes. Ne supposez pas que « c'est inclus » sans l'avoir vérifié.</p>
+
+        <h2 id="les-cinq-grandes-formules">Les cinq grandes formules</h2>
+
+        <table>
+        <thead><tr><th>Formule</th><th>Principe</th><th>Qui gère le serveur ?</th><th>Convient plutôt à</th></tr></thead>
+        <tbody>
+        <tr><td>Gratuit</td><td>Espace offert, souvent limité</td><td>L'hébergeur, sans support en général</td><td>Un test, pas une activité</td></tr>
+        <tr><td>Mutualisé</td><td>Ressources partagées avec d'autres sites</td><td>L'hébergeur</td><td>Un site vitrine, un blog, un WordPress à trafic modéré</td></tr>
+        <tr><td>VPS</td><td>Serveur partagé mais compartimenté</td><td>Vous (système, serveur web, fichiers)</td><td>Un projet qui demande une configuration précise</td></tr>
+        <tr><td>Dédié</td><td>Serveur réservé à un seul client</td><td>Vous, en grande partie</td><td>Fort trafic, grosses bases de données</td></tr>
+        <tr><td>Cloud</td><td>Réseau de serveurs virtuels, facturé à l'usage</td><td>Une équipe technique</td><td>Une organisation avec une forte expertise</td></tr>
+        </tbody>
+        </table>
+
+        <p class="note">Source : OVHcloud, « Qu'est-ce que l'hébergement web ? ». Le VPS exige davantage de connaissances techniques : c'est vous qui entretenez le serveur.</p>
+
+        <p>Pour une TPE, le choix se joue presque toujours entre un mutualisé géré par l'hébergeur et une solution statique. Un VPS n'a de sens que si quelqu'un sait l'administrer et le maintenir à jour : sinon, vous héritez des mises à jour de sécurité que l'hébergeur faisait pour vous.</p>
+
+        <h2 id="et-l-hebergement-statique">Et l'hébergement statique ?</h2>
+
+        <p>Un site statique est fait de pages déjà construites, sans base de données ni logiciel serveur à maintenir. Des services comme GitHub Pages en proposent. Moins de composants, c'est moins de choses à mettre à jour, donc moins de points d'entrée pour une attaque.</p>
+
+        <p>Il y a cependant des limites à lire avant de se lancer. La documentation de GitHub Pages indique que le service n'est pas destiné à servir d'hébergement gratuit pour « faire tourner votre activité en ligne » ni pour un site principalement tourné vers des transactions commerciales ou un logiciel en ligne. Elle fixe aussi une taille maximale de 1 Go pour le site publié et une limite indicative de 100 Go de bande passante par mois. Un site vitrine de présentation ne traite pas de transactions, mais un site avec paiement ou espace client n'a rien à faire sur ce type d'offre.</p>
+
+        <p>Autre point : un site statique n'a pas de traitement côté serveur. Un formulaire de contact passe par un service tiers ou par un script séparé, ce qui se prévoit dès la conception.</p>
+
+        <h2 id="les-criteres-qui-comptent-vraiment">Les critères qui comptent vraiment</h2>
+
+        <ol>
+          <li><strong>Le support.</strong> Un hébergeur qui joint un humain par e-mail ou par téléphone en heures ouvrables vaut mieux qu'un forum. OVHcloud recommande a minima une assistance par téléphone et par e-mail pendant les heures ouvrables.</li>
+          <li><strong>La disponibilité.</strong> Regardez ce que l'hébergeur s'engage à fournir par écrit, pas seulement ce que dit la page commerciale.</li>
+          <li><strong>Les sauvegardes.</strong> Où sont-elles stockées, à quelle fréquence, et qui les restaure ? La CNIL déconseille de garder la sauvegarde dans le même centre de données que les données. Testez une restauration au moins une fois.</li>
+          <li><strong>Le HTTPS.</strong> Un certificat doit être fourni et renouvelé automatiquement.</li>
+          <li><strong>La possibilité de partir.</strong> Pouvez-vous exporter vos fichiers et votre base ? Qui est titulaire du compte ? Vous devez être propriétaire de l'hébergement comme du nom de domaine.</li>
+          <li><strong>Le courrier.</strong> Si votre adresse e-mail est liée à l'hébergement, un changement d'hébergeur implique aussi de migrer les boîtes.</li>
+        </ol>
+
+        <h2 id="les-obligations-que-l-hebergement-entraine">Les obligations que l'hébergement entraîne</h2>
+
+        <p><strong>Les mentions légales.</strong> Selon le site Bercy Infos Entreprises, la page de mentions légales doit inclure l'hébergeur (nom, raison sociale, adresse, numéro de téléphone), même si le site est hébergé gratuitement. Après un changement d'hébergeur, mettez-la à jour. Le défaut de mentions légales est puni d'un an d'emprisonnement et de 75 000 € d'amende pour une entreprise individuelle (375 000 € pour une société). Le détail est dans l'article sur les <a href="/blog/mentions-legales-site-vitrine/">mentions légales</a>.</p>
+
+        <p><strong>Les données personnelles.</strong> Si votre site collecte des données (un formulaire de contact, par exemple), l'hébergeur qui les stocke agit pour votre compte. La CNIL recommande dans ce cas un contrat qui reprend les exigences de l'article 28 du RGPD, avec notamment la confidentialité, les conditions de restitution et de destruction des données en fin de contrat, et la notification des incidents. Elle précise aussi qu'il ne faut pas recourir à un service cloud sans garantie sur la localisation effective des données ni sur les conditions légales d'un transfert hors de l'Union européenne. Demandez donc où sont les serveurs, et si l'hébergeur propose un contrat de sous-traitance.</p>
+
+        <p><strong>Les données de santé.</strong> Pour ce type de données, la CNIL rappelle qu'un hébergeur doit disposer de la certification HDS.</p>
+
+        <h2 id="ce-qu-il-faut-garder-a-l-esprit">Ce qu'il faut garder à l'esprit</h2>
+
+        <ul>
+          <li>Choisir un hébergeur « gratuit » pour un site professionnel, c'est accepter l'absence de support et de garanties : OVHcloud le signale lui-même.</li>
+          <li>Passer à une formule plus puissante ne règle pas un site lent si le problème vient des images ou des extensions. Voyez d'abord <a href="/blog/site-web-lent-comment-accelerer/">pourquoi un site est lent</a>.</li>
+          <li>Quel que soit l'hébergeur, les mises à jour et la sécurité du site restent à traiter : voir <a href="/blog/securiser-site-web-petite-entreprise/">les six réflexes de sécurité</a>.</li>
+        </ul>
+
+        <h2 id="comment-je-procede">Comment je procède</h2>
+
+        <p>Pour un site vitrine, je m'occupe de la réservation du nom de domaine à votre nom, de l'hébergement et de la mise en ligne, et l'hébergement d'un site vitrine peut souvent être gratuit. Mes offres de <a href="/creation-site-vitrine/">création de site vitrine</a> vont de 800 à 2 500 €. Si votre site existe déjà et que vous voulez que quelqu'un surveille l'hébergement, les mises à jour et les sauvegardes, c'est l'objet de la <a href="/maintenance-site-web/">maintenance de site web</a>, dès 50 €/mois.</p>
+
+        <h2 id="sources">Sources</h2>
+
+        <ul>
+          <li><a href="https://www.ovhcloud.com/fr-ca/learn/what-is-web-hosting/" rel="noopener">OVHcloud, Qu'est-ce que l'hébergement web ? (consulté le 28 décembre 2026)</a></li>
+          <li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits" rel="noopener">GitHub Docs, GitHub Pages limits (consulté le 28 décembre 2026)</a></li>
+          <li><a href="https://www.cnil.fr/fr/securite-gerer-la-sous-traitance" rel="noopener">CNIL, Sécurité : gérer la sous-traitance (fiche du 14 mars 2024, consultée le 28 décembre 2026)</a></li>
+          <li><a href="https://www.cnil.fr/fr/securite-cloud-informatique-en-nuage" rel="noopener">CNIL, Sécurité : cloud, informatique en nuage (fiche du 14 mars 2024, consultée le 28 décembre 2026)</a></li>
+          <li><a href="https://www.economie.gouv.fr/entreprises/site-internet-mentions-obligatoires" rel="noopener">Bercy Infos Entreprises, Mentions sur votre site internet : les obligations à respecter (écrit le 11 décembre 2025, consulté le 28 décembre 2026)</a></li>
+          <li><a href="/creation-site-vitrine/">Mounirou Cissé, Création de site vitrine</a></li>
+          <li><a href="/maintenance-site-web/">Mounirou Cissé, Maintenance de site web</a></li>
+        </ul>
+
+        <h2>À lire aussi</h2>
+        <ul>
+          <li><a href="/blog/choisir-nom-de-domaine/">Comment choisir son nom de domaine (et ne pas le regretter)</a></li>
+          <li><a href="/blog/securiser-site-web-petite-entreprise/">Sécuriser le site d'une petite entreprise : les 6 réflexes de base</a></li>
+          <li><a href="/blog/mentions-legales-site-vitrine/">Mentions légales d'un site : ce qui est obligatoire</a></li>
+        </ul>
+
+        <aside class="art-cta">
+          <h2>Un doute sur l'hébergement de votre site ?</h2>
+          <p>Décrivez votre site et son trafic. Je vous dis quelle formule est adaptée, et je m'occupe de la mise en ligne.</p>
+          <a class="btn" href="#contact">Parler de mon hébergement</a>
+        </aside>
+      </div>
+    </div>
+  </article>
+
+  <!-- CONTACT -->
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <h2>Un doute sur l'hébergement de votre site ?</h2>
+      <p style="margin-top:16px;max-width:52ch">Réponse sous 24 h en semaine. Décrivez votre besoin en quelques lignes, je vous dis ce qui est faisable, en combien de temps et pour quel prix.</p>
+      <form class="cform" id="cform" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="1e90bb98-832b-46aa-9f76-d436bba213b8">
+        <input type="hidden" name="subject" value="Nouveau message depuis mouniroucisse.fr (Article choisir-hebergement-site-web)">
+        <input type="hidden" name="from_name" value="Portfolio mouniroucisse.fr">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas cocher (anti-spam)">
+        <div class="row">
+          <label>Nom<input type="text" name="name" required autocomplete="name"></label>
+          <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Votre projet en quelques mots<textarea name="message" required placeholder="Ex. : mon site WordPress est lent et mon hébergeur ne répond plus. Que me conseillez-vous ?"></textarea></label>
+        <button class="btn" type="submit">Envoyer le message</button>
+        <p class="legal">Vos informations servent uniquement à vous répondre et ne sont jamais transmises à des tiers. <a href="/mentions-legales.html">Données personnelles et mentions légales</a></p>
+        <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
+      </form>
+      <p style="margin:30px 0 8px">
+        <a class="mail" id="mail" href="mailto:contact@mouniroucisse.fr">contact@mouniroucisse.fr</a>
+        <span class="copied" id="copied">Copié</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:contact@mouniroucisse.fr?subject=Projet%20web">Écrire un mail</a>
+        <button class="btn ghost" id="copy">Copier l'adresse</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/mounirou-cisse-a86a4a1a1/" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://www.malt.fr/profile/mouniroucisse" rel="noopener">Malt</a>
+        <a class="btn ghost" href="https://github.com/Mounirou19" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.instagram.com/mounirou6c/" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Mounirou Cissé — Développeur web freelance, Île-de-France</span>
+  <span><a href="/creation-site-vitrine/">Site vitrine</a> · <a href="/application-web-sur-mesure/">Application web</a> · <a href="/automatisation-n8n/">Automatisation n8n</a> · <a href="/maintenance-site-web/">Maintenance</a> · <a href="/developpeur-web-freelance/">Développeur freelance</a> · <a href="/diagnostic-facture-electronique/">Diagnostic facture électronique</a> · <a href="/blog/">Conseils</a> · <a href="/mentions-legales.html">Mentions légales</a></span>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
